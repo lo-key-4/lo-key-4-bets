@@ -1,14 +1,14 @@
 # Polymarket US paper bot -- running results
 
-_Updated Dec 11, 12:59 AM ET. No real money. Real bids/asks, Polymarket US fees included._
+_Updated Dec 11, 02:59 AM ET. No real money. Real bids/asks, Polymarket US fees included._
 
 | Strategy | Market | Trades | Win rate | Staked | P&L | ROI | vs 3.2% |
 |---|---|---|---|---|---|---|---|
-| TAKER | 5m | 2179 | 55% | $21,790 | $+2,985.85 | +13.7% | ABOVE |
-| TAKER | 15m | 798 | 52% | $7,980 | $+191.67 | +2.4% | below |
-| TAKER | 1h | 238 | 52% | $2,380 | $+57.90 | +2.4% | below |
-| SCALP | 5m | 1460 | 51% | $14,600 | $-1,199.73 | -8.2% | below |
-| SCALP | 15m | 667 | 47% | $6,670 | $-675.73 | -10.1% | below |
-| MAKER | 5m | 4280 | 34% | $17,255 | $-2,534.44 | -14.7% | below |
-| MAKER | 15m | 2296 | 44% | $11,143 | $-942.50 | -8.5% | below |
-| MAKER | 1h | 700 | 50% | $3,325 | $+129.90 | +3.9% | ABOVE |
+| TAKER | 5m | 2182 | 55% | $21,820 | $+2,993.24 | +13.7% | ABOVE |
+| TAKER | 15m | 799 | 52% | $7,990 | $+201.60 | +2.5% | below |
+| TAKER | 1h | 239 | 51% | $2,390 | $+47.43 | +2.0% | below |
+| SCALP | 5m | 1461 | 51% | $14,610 | $-1,197.34 | -8.2% | below |
+| SCALP | 15m | 668 | 47% | $6,680 | $-674.78 | -10.1% | below |
+| MAKER | 5m | 4286 | 34% | $17,291 | $-2,541.15 | -14.7% | below |
+| MAKER | 15m | 2299 | 44% | $11,160 | $-940.39 | -8.4% | below |
+| MAKER | 1h | 703 | 50% | $3,339 | $+146.05 | +4.4% | ABOVE |
