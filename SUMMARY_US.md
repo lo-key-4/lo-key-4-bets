@@ -1,6 +1,6 @@
 # Polymarket US paper bot -- running results
 
-_Updated Dec 16, 01:59 PM ET. No real money. Real bids/asks, Polymarket US fees included._
+_Updated Dec 16, 03:59 PM ET. No real money. Real bids/asks, Polymarket US fees included._
 
 | Strategy | Market | Trades | Win rate | Staked | P&L | ROI | vs 3.2% |
 |---|---|---|---|---|---|---|---|
